@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario Diagnóstico: Competencias Inclusivas</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        :root {
+            --color-principal: #0077b6; /* Azul profundo */
+            --color-secundario: #48cae4; /* Azul brillante */
+            --color-fondo: #1a1a2e; /* Fondo oscuro (epic) */
+            --color-texto: #e9ecef; /* Texto claro */
+            --color-card: #2e2e4e; /* Fondo de sección */
+            --color-sombra: rgba(0, 0, 0, 0.5);
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--color-fondo);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--color-sombra);
+        }
+
+        h1 {
+            color: var(--color-secundario);
+            text-align: center;
+            border-bottom: 3px solid var(--color-principal);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-shadow: 0 0 5px var(--color-principal);
+        }
+
+        .seccion {
+            background-color: var(--color-card);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border-left: 5px solid var(--color-secundario);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: var(--color-secundario);
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .pregunta {
+            margin-bottom: 20px;
+            border-top: 1px dashed var(--color-principal);
+            padding-top: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .opcions-likert {
+            display: flex;
+            justify-content: space-between;
+            background-color: #1a1a3e;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .opcion-radio {
+            text-align: center;
+            cursor: pointer;
+        }
+        
+        .opcion-radio input[type="radio"] {
+            margin-top: 5px;
+            accent-color: var(--color-secundario);
+        }
+        
+        textarea {
+            width: 98%;
+            padding: 10px;
+            border: 1px solid var(--color-principal);
+            border-radius: 5px;
+            background-color: #38385e;
+            color: var(--color-texto);
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: var(--color-principal);
+            color: var(--color-texto);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            box-shadow: 0 5px 15px var(--color-principal);
+        }
+
+        .submit-btn:hover {
+            background-color: var(--color-secundario);
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px var(--color-secundario);
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Avaliación de Competencias Inclusivas: Claustro Docente</h1>
+    <p style="text-align: center; color: #a0aec0;">Ferramenta de diagnóstico para a planificación formativa.</p>
+
+    <form onsubmit="alert('Datos enviados ao Servidor de Apoio. Grazas pola súa contribución ao plan de mellora.'); return false;">
+
+        <section class="seccion">
+            <h2>BLOQUE I: Coñecemento Conceptual e Terminolóxico</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore o seu nivel de acordo cos seguintes enunciados (1=Totalmente en Desacordo; 5=Totalmente de Acordo).</p>
+
+            <div class="pregunta">
+                <label>1. Distingo con claridade as diferenzas entre os termos 'Necesidades Educativas Especiais (NEE)' e 'Necesidades Específicas de Apoio Educativo (NESE)'.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p1_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p1_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p1_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p1_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p1_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>2. Coñezo as implicacións da Parálise Cerebral Infantil (PCI) no desenvolvemento cognitivo, motor e comunicativo do alumnado de Infantil (caso Saúl).</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p2_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p2_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p2_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p2_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p2_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>3. Que elemento se considera imprescindible para garantir a validez legal dunha Adaptación Curricular Individualizada (ACI)?</label>
+                <textarea name="p3_aberta" placeholder="Escriba a súa resposta aquí..."></textarea>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>BLOQUE II: Práctica Metodolóxica e DUA</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore o seu nivel de acordo cos seguintes enunciados.</p>
+            
+            <div class="pregunta">
+                <label>4. Aplico os principios do Deseño Universal de Aprendizaxe (DUA) de xeito habitual nas miñas programacións para ofrecer múltiples formas de representación e expresión.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p4_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p4_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p4_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p4_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p4_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>5. Sei deseñar e implementar axudas técnicas de baixo custo para a manipulación de materiais (p. ex., adaptación de agarres, superficies antiescorregadizas).</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p5_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p5_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p5_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p5_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p5_likert" value="5"></label>
+                </div>
+            </div>
+            
+            <div class="pregunta">
+                <label>6. Describa brevemente como usaría o Reloxo Visual (Time-Timer) en conxunto coa Axenda Visual para facilitar a transición entre o 'Recanto de Xogo Simbólico' e a 'Psicomotricidade'.</label>
+                <textarea name="p6_aberta" placeholder="Escriba a súa estratexia aquí..."></textarea>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>BLOQUE III: Inclusión Social e Clima de Aula</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore a súa confianza na xestión do clima de aula.</p>
+
+            <div class="pregunta">
+                <label>7. Sinto que o meu Plan de Acción Titorial (PAT) desenvolve de forma efectiva a empatía e a valoración da diversidade por parte do alumnado.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p7_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p7_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p7_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p7_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p7_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>8. Sei utilizar e integrar o sistema de pictogramas ou o SAAC de Saúl durante as actividades de Asemblea e as explicacións grupais.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p8_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p8_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p8_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p8_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p8_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>9. Como abordaría unha situación na que os compañeiros/as mostren sobreprotección excesiva cara a Saúl, limitando a súa autonomía?</label>
+                <textarea name="p9_aberta" placeholder="Escriba a súa estratexia de intervención..."></textarea>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>BLOQUE IV: Coordinación e Recursos</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore a eficacia da coordinación e o uso de recursos.</p>
+
+            <div class="pregunta">
+                <label>10. O nivel de coordinación interprofesional coa PT, AL e Fisioterapeuta é óptimo e as estratexias aplicadas son coherentes entre todas as áreas.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p10_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p10_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p10_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p10_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p10_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>11. Coñezo os procedementos establecidos no centro para solicitar novos recursos de Tecnoloxía de Apoio (TA) ou adaptacións de infraestrutura.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p11_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p11_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p11_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p11_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p11_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>12. Cal é o tema de formación continua (obradoiros, charlas...) que considera máis urxente ou útil neste momento para mellorar a súa atención á diversidade?</label>
+                <textarea name="p12_aberta" placeholder="Escriba a súa suxestión aquí..."></textarea>
+            </div>
+        </section>
+
+        <button type="submit" class="submit-btn">ENVIAR DATOS DA AVALIACIÓN</button>
+    </form>
+</div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
